@@ -6,7 +6,7 @@ An independent studio in Australia making simple, private, cross-platform apps f
 
 Back up every photo and video straight to your own NAS. No cloud, no account. Set it up once and new photos go to your NAS automatically on your home Wi-Fi. Works with any NAS that speaks SMB or WebDAV (Synology, QNAP, UGREEN, TrueNAS, or a USB disk shared by your router), and comes with a full file manager.
 
-[App Store](https://apps.apple.com/app/id6838166989) · [Google Play](https://play.google.com/store/apps/details?id=com.melonapp.fileexplorer) · [Support](https://github.com/hamimelon-studio/kmp-file-explorer-release/blob/main/support.md) · [Privacy](https://github.com/hamimelon-studio/kmp-file-explorer-release/blob/main/privacy.md)
+[App Store](https://apps.apple.com/app/id6838166989) · [Google Play](https://play.google.com/store/apps/details?id=com.melonapp.fileexplorer) · [Docs and user guide](https://hamimelon-studio.github.io/kmp-file-explorer-release/) · [Support](https://hamimelon-studio.github.io/kmp-file-explorer-release/support.html) · [Privacy](https://hamimelon-studio.github.io/kmp-file-explorer-release/privacy.html)
 
 **Join the Android beta in 3 steps**
 
@@ -18,7 +18,7 @@ Back up every photo and video straight to your own NAS. No cloud, no account. Se
 
 Countdown, alarm clock, stopwatch, Pomodoro and workout timers in one app. Free, with no account and no in-app purchases.
 
-[App Store](https://apps.apple.com/app/id6761600210) · [Google Play](https://play.google.com/store/apps/details?id=com.mikeapp.timer) · [Privacy](https://github.com/hamimelon-studio/kmp-exercise-timer-release/blob/main/Privacy%20policy.md)
+[App Store](https://apps.apple.com/app/id6761600210) · [Google Play](https://play.google.com/store/apps/details?id=com.mikeapp.timer) · [Docs and user guide](https://hamimelon-studio.github.io/kmp-exercise-timer-release/) · [Support](https://hamimelon-studio.github.io/kmp-exercise-timer-release/support.html) · [Privacy](https://hamimelon-studio.github.io/kmp-exercise-timer-release/privacy.html)
 
 ### Talk to us
 
