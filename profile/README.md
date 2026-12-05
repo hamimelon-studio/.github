@@ -8,7 +8,7 @@ Back up every photo and video straight to your own NAS. No cloud, no account. Se
 
 [App Store](https://apps.apple.com/app/id6838166989) · [Google Play](https://play.google.com/store/apps/details?id=com.melonapp.fileexplorer) · [Docs and user guide](https://hamimelon-studio.github.io/kmp-file-explorer-release/) · [Support](https://hamimelon-studio.github.io/kmp-file-explorer-release/support.html) · [Privacy](https://hamimelon-studio.github.io/kmp-file-explorer-release/privacy.html)
 
-**Join the Android beta in 3 steps**
+**Join the Android beta in 3 steps** ([step-by-step help](https://hamimelon-studio.github.io/kmp-file-explorer-release/beta.html))
 
 1. Join the tester group: [groups.google.com/g/melon-studio-manager-users](https://groups.google.com/g/melon-studio-manager-users)
 2. Opt in with the same Google account: [play.google.com/apps/testing/com.melonapp.fileexplorer](https://play.google.com/apps/testing/com.melonapp.fileexplorer)
